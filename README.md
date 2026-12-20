@@ -24,6 +24,7 @@ Single-file HTML games: download, open in any modern browser, play. No install, 
 | <img src="https://householdlogistics.us/covers/hollow-circuit-cover.webp" width="260"> | **THE HOLLOW CIRCUIT** (Raven) — a tactical grid crawler through folding corridors. | [Gumroad](https://logistichouse.gumroad.com/l/osxgsa) |
 | <img src="https://householdlogistics.us/covers/void-runner-cover.webp" width="260"> | **VOID RUNNER** (Raven) — a fast lane-switching arcade runner. Dodge the gates, chase the shards. | [Gumroad](https://logistichouse.gumroad.com/l/xjkjhp) |
 | <img src="https://householdlogistics.us/covers/neon-lock-cover.webp" width="260"> | **NEON LOCK** (Raven) — a pattern-memory lockbreaker against the countdown. | [Gumroad](https://logistichouse.gumroad.com/l/khzdxr) |
+| <img src="https://householdlogistics.us/covers/black-glass-relay-cover.webp" width="260"> | **NYX: Black Glass Relay** — a light-routing puzzle. Flip the mirrors, bend the cyan beam, wake all ten beacons. | [Gumroad](https://logistichouse.gumroad.com/l/letnmh) |
 
 ## 🛠️ Software & tools
 

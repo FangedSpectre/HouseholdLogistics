@@ -10,6 +10,7 @@ Prices in USD, as listed on [HouseholdLogistics.us](https://householdlogistics.u
 - **THE HOLLOW CIRCUIT** (Raven) — Turn-based tactics on a folding grid: scan, move, Veil, Ward. [Buy](https://logistichouse.gumroad.com/l/osxgsa)
 - **VOID RUNNER** (Raven) — Lane-switching arcade runner with a personal-best chase. [Buy](https://logistichouse.gumroad.com/l/xjkjhp)
 - **NEON LOCK** (Raven) — Pattern-memory lockbreaker with escalating rounds and a countdown clock. [Buy](https://logistichouse.gumroad.com/l/khzdxr)
+- **NYX: Black Glass Relay** — Light-routing puzzle: flip the mirrors, bend the cyan beam, wake all ten beacons; exact par on every level and a secret Eleventh Light for a perfect relay. [Buy](https://logistichouse.gumroad.com/l/letnmh)
 
 ## Software
 
