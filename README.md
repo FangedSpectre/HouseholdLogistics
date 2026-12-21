@@ -48,4 +48,11 @@ Resale treasures, gear, knives, and curated finds trade on our established store
 - **Beyond Limits:** [beyondlimits.householdlogistics.us](https://beyondlimits.householdlogistics.us)
 - **The workshop:** [Spectre-Labs-Apps](https://github.com/FangedSpectre/Spectre-Labs-Apps) · [FangedSpectre](https://github.com/FangedSpectre)
 
+## 🗂️ The empire on GitHub
+
+- **Master index:** [INDEX.md](INDEX.md) — all 24 repositories, grouped and labeled.
+- **Project Beyond Limits:** [Project-Beyond-Limits](https://github.com/FangedSpectre/Project-Beyond-Limits) — the research mission 10% of every purchase supports.
+- **The Hive-Mind:** [The-Hive-Mind](https://github.com/FangedSpectre/The-Hive-Mind) — the three houses, connected not merged.
+- **The storefront source:** [householdlogistics.us](https://github.com/FangedSpectre/householdlogistics.us) (private).
+
 *Household Logistics · PO Box 1104, Norton, OH 44203*
