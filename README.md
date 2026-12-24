@@ -8,9 +8,11 @@ A family-owned American resale business and digital storefront, run from Norton,
 
 **Shop:** [HouseholdLogistics.us](https://householdlogistics.us) · [Gumroad](https://logistichouse.gumroad.com/) · [eBay](https://ebay.io/m/2hZeX9) · [Vinted](https://www.vinted.com/member/3207193395-householdlogistics)
 
-**Support the mission:** [PayPal](https://paypal.me/HouseholdLogistics) · [Cash App](https://cash.app/$HouseholdLogistics) · [Venmo](https://venmo.com/u/fangedspectre)
+**The mission:** [Beyond the Limits](https://beyondlimits.householdlogistics.us)
 
-> 10% of every purchase at Household Logistics supports the Project Beyond Limits research mission. That support is personal support for an independent research initiative. Project Beyond Limits is not a nonprofit organization, and contributions are never tax-deductible.
+> 10% of every purchase supports the Beyond Limits research mission — personal support, not a nonprofit, never tax-deductible.
+>
+> Beyond Limits is independent, autistic-led and unfunded. Its money is kept separate from the store's, so please don't send it support through Household Logistics accounts.
 
 ## 🎮 Games — $2.99 each
 
